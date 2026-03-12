@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let valorJantar = prompt("Qual o valor do jantar? Ex: 30.00");
+        let txGarcom = valorJantar * 0.10;
+        let totalJantar = Number(valorJantar) + txGarcom;
+
+        console.log(`A taxa do Garçom foi de R$${txGarcom.toFixed(2)} e o valor do Jantar foi de R$ ${valorJantar}, logo o valor total a ser pago é de ${totalJantar}`);
+        alert(`O valor do jantar foi de ${totalJantar}\n e o valor da Taxa do garçom foi de ${txGarcom.toFixed(2)}`)
+    </script>
+</body>
+</html>
